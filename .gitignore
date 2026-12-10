@@ -1,0 +1,54 @@
+##############################################
+### >>--> NN project files to ignore <--<< ###
+##############################################
+
+data
+**logs
+final_scripts_and_data
+
+###############################################################
+### >>--> Google AI's simple project files to ignore  <--<< ###
+###############################################################
+
+# Compiled/Generated Files
+*.o
+*.exe
+*.dll
+*.so
+*.pyc
+*.class
+
+# IDE/Editor Settings
+*.idea/
+*.project
+*.suo
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+Thumbs.db
+
+########################################################################
+### >>--> Linux files to ignore from github/gitignore template <--<< ###
+########################################################################
+
+*~
+
+# temporary files which can be created if a process still has a handle open of a deleted file
+.fuse_hidden*
+
+# KDE directory preferences
+.directory
+
+# Linux trash folder which might appear on any partition or disk
+.Trash-*
+
+# .nfs files are created when an open file is removed but is still being accessed
+.nfs
+.Rproj.user 
+
+########################################################################
+### >>-->  Mac files to ignore from github/gitignore template  <--<< ###
+########################################################################
+.DS_Store
